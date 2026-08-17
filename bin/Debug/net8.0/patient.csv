@@ -1,0 +1,4 @@
+patientId,firstName,lastName,doctorId,email,password,phone,streetNo,streetName,city,state
+patient1,Mihir,Chauhan,null,mihirchauhan756@gmail.com,abc,487237231,12,Glebe st,Parramatta,NSW
+patient2,Jargon,Patel,doctor3,jargon@gmail.com,mihir1245,489238490,1,Jargo st,Katoomba,NSW
+patient3,Arindam,Bairagi,null,arin431@gmail.com,5IUGSIN,48923271,1,Bairagi st,Doonside,NSW

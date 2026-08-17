@@ -1,0 +1,4 @@
+doctorId,firstName,lastName,email,phone,password,streetNo,streetName,city,state
+doctor1,Deepak,Chaurasiya,dc@gmail.com,476234656,abc,12,Glebe,Parramatta,NSW
+doctor2,Rohan,Sah,ro@me.com,384923192,Dr RohanSah#,3,Landsdown st,Parramatta,NSW
+doctor3,Mihir,Chauhan,m@gm.com,489237231,MihirChauhan#,1,Glebe,Paramatta,NSW
