@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Model",
+    "\\View",
+    "\\View\\Login",
+    "\\View\\PatientMenu"
+  ],
+  "SelectedNode": "\\View\\Login\\LoginPage.cs",
+  "PreviewInSolutionExplorer": false
+}
